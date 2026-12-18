@@ -1,5 +1,9 @@
 # Repository guide
 
+## Go skill
+
+Before planning, implementing, testing, or reviewing Go changes, every agent must load and apply the `golang-pro` skill in its own session. For shared `go-common` helper work, read applicable module docs and verify APIs against versions pinned in the consuming `go.mod`.
+
 ## Ownership
 
 This service discovers, orders, executes, and records database migrations, including version and hash checks. It does not design application schemas, own migration content, or implement business rules.
