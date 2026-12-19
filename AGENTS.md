@@ -2,7 +2,9 @@
 
 ## Go skill
 
-Before planning, implementing, testing, or reviewing Go changes, every agent must load and apply the `golang-pro` skill in its own session. For shared `go-common` helper work, read applicable module docs and verify APIs against versions pinned in the consuming `go.mod`.
+Before planning, implementing, testing, or reviewing Go changes, every agent must load and apply the `golang-pro` skill in its own session.
+
+For technical decisions or edits, every role, including architecture and technical reviewers, must follow the shared [framework documentation and skill evidence rule](../AGENTS.md#framework-documentation-and-skill-evidence) in its own session. This repository pins the legacy monolithic `github.com/webdevelop-pro/go-common` module. For changes involving it, inspect the imported package source at the exact version selected by this repository's `go.mod`; use a package README from that pinned module if present. Do not treat current `github.com/global-torque/go-common/<component>/v2` or `/v3` APIs as its contract or migrate package paths under this guidance.
 
 ## Ownership
 
